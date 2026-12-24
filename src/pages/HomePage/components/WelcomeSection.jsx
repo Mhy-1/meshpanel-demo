@@ -36,7 +36,7 @@ const WelcomeSection = () => {
               letterSpacing: '-0.5px',
             }}
           >
-            {timeOfDay()}، مشاري
+            {timeOfDay()}، زيد
           </Typography>
           <Chip
             label="الوضع التجريبي"

@@ -111,7 +111,7 @@ export const recentActivities = [
     action: 'created',
     title: 'إعادة تصميم منصة التجارة الإلكترونية',
     timestamp: new Date(Date.now() - 15 * 60000),
-    user: 'مشاري دعجم',
+    user: 'زيد التجريبي',
   },
   {
     id: 'act-2',
@@ -127,23 +127,23 @@ export const recentActivities = [
     action: 'updated',
     title: 'تحديث مستوى React.js',
     timestamp: new Date(Date.now() - 2 * 3600000),
-    user: 'مشاري دعجم',
+    user: 'زيد التجريبي',
   },
   {
     id: 'act-4',
     type: 'certification',
     action: 'created',
-    title: 'شهادة AWS Solutions Architect',
+    title: 'شهادة هندسة السحابة من أكاديمية المثال',
     timestamp: new Date(Date.now() - 5 * 3600000),
-    user: 'مشاري دعجم',
+    user: 'زيد التجريبي',
   },
   {
     id: 'act-5',
     type: 'experience',
     action: 'created',
-    title: 'مطور أول في شركة InnovateTech',
+    title: 'مطور أول في شركة المثال التقنية',
     timestamp: new Date(Date.now() - 24 * 3600000),
-    user: 'مشاري دعجم',
+    user: 'زيد التجريبي',
   },
 ];
 
@@ -166,8 +166,8 @@ export const systemStatus = {
 export const usersData = [
   {
     id: 'usr-1',
-    name: 'مشاري دعجم',
-    email: 'mshari@example.com',
+    name: 'زيد التجريبي',
+    email: 'zaid@example.com',
     role: 'مدير',
     status: 'active',
     lastActive: new Date(Date.now() - 5 * 60000),
@@ -237,8 +237,8 @@ export const auditLogs = [
   {
     id: 'log-1',
     action: 'user.login',
-    user: 'مشاري دعجم',
-    userEmail: 'mshari@example.com',
+    user: 'زيد التجريبي',
+    userEmail: 'zaid@example.com',
     timestamp: new Date(Date.now() - 5 * 60000),
     details: 'تسجيل دخول ناجح من 192.168.1.1',
     severity: 'info',
@@ -247,8 +247,8 @@ export const auditLogs = [
   {
     id: 'log-2',
     action: 'project.create',
-    user: 'مشاري دعجم',
-    userEmail: 'mshari@example.com',
+    user: 'زيد التجريبي',
+    userEmail: 'zaid@example.com',
     timestamp: new Date(Date.now() - 15 * 60000),
     details: 'إنشاء مشروع: إعادة تصميم منصة التجارة الإلكترونية',
     severity: 'info',
@@ -319,12 +319,12 @@ export const auditLogs = [
 // Portfolio Data
 export const portfolioData = {
   about: {
-    name: 'مشاري دعجم',
+    name: 'زيد التجريبي',
     title: 'مطور Full-Stack أول',
-    bio: 'مهندس برمجيات شغوف مع خبرة تزيد عن 8 سنوات في بناء تطبيقات ويب قابلة للتوسع. متخصص في React و Node.js والبنية التحتية السحابية.',
+    bio: 'شخصية خيالية لأغراض العرض: مهندس برمجيات شغوف مع خبرة تزيد عن 8 سنوات في بناء تطبيقات ويب قابلة للتوسع. متخصص في React و Node.js والبنية التحتية السحابية.',
     location: 'الرياض، المملكة العربية السعودية',
-    email: 'demo@meshpanel.com',
-    phone: '+966 55 123 4567',
+    email: 'zaid@example.com',
+    phone: '+966 50 000 0000',
   },
   skills: [
     { name: 'React.js', level: 95, category: 'الواجهة الأمامية' },
@@ -368,30 +368,30 @@ export const portfolioData = {
   experience: [
     {
       id: 'exp-1',
-      company: 'InnovateTech Inc.',
+      company: 'شركة المثال التقنية',
       role: 'مطور Full-Stack أول',
       duration: '2021 - الحالي',
       description: 'قيادة تطوير منتجات SaaS للمؤسسات.',
     },
     {
       id: 'exp-2',
-      company: 'StartupXYZ',
+      company: 'شركة النموذج الناشئة',
       role: 'مطور Full-Stack',
       duration: '2018 - 2021',
       description: 'بناء وتوسيع تطبيقات ويب متعددة من الصفر.',
     },
     {
       id: 'exp-3',
-      company: 'Tech Solutions Ltd.',
+      company: 'مؤسسة التجربة للبرمجيات',
       role: 'مطور مبتدئ',
       duration: '2016 - 2018',
       description: 'بدأ مسيرته في بناء تطبيقات الويب وواجهات API.',
     },
   ],
   certifications: [
-    { name: 'AWS Solutions Architect', issuer: 'Amazon Web Services', year: 2023 },
-    { name: 'Google Cloud Professional', issuer: 'Google', year: 2022 },
-    { name: 'React Developer Certification', issuer: 'Meta', year: 2022 },
+    { name: 'شهادة هندسة السحابة', issuer: 'أكاديمية المثال', year: 2023 },
+    { name: 'شهادة تشغيل الأنظمة', issuer: 'معهد النموذج', year: 2022 },
+    { name: 'شهادة تطوير الواجهات', issuer: 'مركز التجربة للتدريب', year: 2022 },
   ],
 };
 
