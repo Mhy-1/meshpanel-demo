@@ -1,5 +1,9 @@
-node_modules
-dist
-.env
-.env.local
-.vercel
+node_modules/
+dist/
+test-results/
+playwright-report/
+.vercel/
+.env*
+*.log
+*.tsbuildinfo
+.DS_Store
