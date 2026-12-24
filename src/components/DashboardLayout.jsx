@@ -75,8 +75,8 @@ const DashboardLayout = () => {
 
   // Demo user data
   const demoUser = {
-    name: 'مشاري دعجم',
-    email: 'demo@meshpanel.com',
+    name: 'زيد التجريبي',
+    email: 'zaid@example.com',
     role: 'مدير',
   };
 
@@ -340,7 +340,7 @@ const DashboardLayout = () => {
               <Button
                 variant="outlined"
                 startIcon={<GitHubIcon />}
-                href="https://github.com/msharyjam/meshpanel-demo"
+                href="https://github.com/Mhy-1/meshpanel-demo"
                 target="_blank"
                 rel="noopener noreferrer"
                 fullWidth
@@ -373,7 +373,7 @@ const DashboardLayout = () => {
           ) : (
             <Tooltip title="عرض على GitHub" placement="left">
               <IconButton
-                href="https://github.com/msharyjam/meshpanel-demo"
+                href="https://github.com/Mhy-1/meshpanel-demo"
                 target="_blank"
                 rel="noopener noreferrer"
                 size="small"
