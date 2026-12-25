@@ -111,7 +111,7 @@ test('tearing the strip starts a new one, and broken storage is no trouble', asy
   await page.evaluate(() => localStorage.setItem('meshpanel', '{"settings":{"rate":9000,"timeout":"x"},"guided":[]'));
   await page.reload();
   await ready(page);
-  await expect(page.getByRole('radio', { name: '20', exact: true })).toBeChecked();
+  await expect(page.getByRole('radiogroup', { name: 'Requests a second' }).getByRole('radio', { name: '20', exact: true })).toBeChecked();
   await page.locator('[data-link="catalogue-cache"]').press('Enter');
   await page.getByRole('radio', { name: '30' }).check({ force: true });
   await expect(page.locator('.log li')).not.toHaveCount(0);
@@ -218,7 +218,7 @@ test('in forced colours the chosen setting and the breaker switch can still be t
   expect(await look('.switch i')).not.toBe(on);
 
   await page.locator('.bar').evaluate((bar) => bar.remove());
-  const twenty = 'fieldset label:has(input:checked) >> nth=0';
+  const twenty = '.choice label:has(input:checked) >> nth=0';
   await page.locator(twenty).evaluate((label) => label.setAttribute('data-was', 'chosen'));
   const chosen = await look('[data-was]');
   await page.getByRole('radio', { name: '25', exact: true }).check({ force: true });

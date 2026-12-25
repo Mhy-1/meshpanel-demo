@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 
 import type { LinkId } from '../engine/graph';
 import { storyOf } from '../engine/story';
@@ -252,16 +252,18 @@ interface ChoiceProps<T extends number | boolean> {
   pick: (value: T) => void;
 }
 
+/** Not a fieldset: Safari puts a legend on the border and not into the line with the answers. */
 function Choice<T extends number | boolean>({ name, of, is, say, pick }: ChoiceProps<T>) {
+  const id = useId();
   return (
-    <fieldset>
-      <legend>{name}</legend>
+    <div className="choice" role="radiogroup" aria-labelledby={id}>
+      <span id={id}>{name}</span>
       {of.map((value) => (
         <label key={String(value)}>
           <input type="radio" name={name} checked={value === is} onChange={() => pick(value)} />
           <span>{say(value)}</span>
         </label>
       ))}
-    </fieldset>
+    </div>
   );
 }
