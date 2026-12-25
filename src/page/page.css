@@ -461,43 +461,40 @@ figure {
   min-height: 34rem;
 }
 
-fieldset {
+.choice {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  border: 0;
   border-top: 1.5px solid rgb(28 21 18 / 0.85);
   padding-block: 9px;
 }
 
-.rules p + fieldset {
+.rules p + .choice {
   margin-top: 18px;
 }
 
-fieldset:last-child {
+.choice:last-child {
   border-bottom: 1.5px solid rgb(28 21 18 / 0.85);
 }
 
-/* Only a floated legend takes part in the line of its fieldset. */
-legend {
-  float: inline-start;
+.choice > span {
   flex: 1 1 12em;
   font-weight: 560;
 }
 
-fieldset label {
+.choice label {
   position: relative;
   cursor: pointer;
 }
 
-fieldset input {
+.choice input {
   position: absolute;
   inset: 0;
   opacity: 0;
   cursor: pointer;
 }
 
-fieldset label span {
+.choice label span {
   display: grid;
   place-items: center;
   min-width: 52px;
@@ -508,16 +505,16 @@ fieldset label span {
   font-variant-numeric: tabular-nums;
 }
 
-fieldset label:hover span {
+.choice label:hover span {
   background: rgb(28 21 18 / 0.12);
 }
 
-fieldset input:checked + span {
+.choice input:checked + span {
   color: var(--coat);
   background: var(--ink);
 }
 
-fieldset input:focus-visible + span {
+.choice input:focus-visible + span {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
 }
@@ -662,17 +659,17 @@ footer p {
     gap: 0;
   }
 
-  legend {
+  .choice > span {
     flex: none;
     width: 100%;
     padding-block: 4px 2px;
   }
 
-  fieldset label {
+  .choice label {
     flex: 1;
   }
 
-  fieldset label span {
+  .choice label span {
     min-width: 0;
     padding-inline: 4px;
     white-space: nowrap;
@@ -834,7 +831,7 @@ footer p {
 
 /* A forced palette takes the fills away, so what was a fill gets a line or a system colour. */
 @media (forced-colors: active) {
-  fieldset input:checked + span {
+  .choice input:checked + span {
     color: HighlightText;
     background: Highlight;
     forced-color-adjust: none;
